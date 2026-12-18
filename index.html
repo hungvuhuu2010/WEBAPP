@@ -61,7 +61,19 @@
 		</button>
 
 		<header id="viewerHeader" class="viewer-header">
-			<!-- ... giữ nguyên nội dung cũ của bạn ... -->
+			<div class="viewer-left">
+				<button id="backBtn" class="btn btn-secondary btn-sm" title="Quay lại danh sách">
+					⬅ Quay lại
+				</button>
+				<div class="viewer-title-group">
+					<span id="viewerIcon" class="viewer-icon">🌐</span>
+					<div>
+						<h2 id="viewerTitle">Tên ứng dụng</h2>
+						<span id="viewerUrlText" class="viewer-url">https://example.com</span>
+					</div>
+				</div>
+			</div>
+
 			<div class="viewer-actions">
 				<button id="refreshFrameBtn" class="btn btn-secondary btn-sm">🔄 Tải lại</button>
 				<button id="fullscreenBtn" class="btn btn-secondary btn-sm">⛶ Toàn màn hình</button>
@@ -69,7 +81,15 @@
 				<button id="hideHeaderBtn" class="btn btn-secondary btn-sm" title="Ẩn thanh tiêu đề">▲ Ẩn</button>
 			</div>
 		</header>
-		<!-- ... giữ nguyên phần viewer-frame-wrap ... -->
+		
+		<div class="viewer-frame-wrap">
+			<div id="frameSpinner" class="frame-loading">
+				<div class="spinner"></div>
+				<span>Đang tải ứng dụng...</span>
+			</div>
+			<iframe id="appFrame" src="about:blank" title="Trình hiển thị ứng dụng"></iframe>
+		</div>
+
 	</div>
     
 

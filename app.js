@@ -169,9 +169,14 @@ function closeViewer() {
 }
 
 // Sự kiện
-el.appFrame.addEventListener('load', () => {
-    el.frameSpinner.hidden = true;
-});
+// Sự kiện tải iframe
+if (el.appFrame && el.frameSpinner) {
+    el.appFrame.addEventListener('load', function () {
+        el.frameSpinner.hidden = true;
+    });
+} else {
+    console.error('Không tìm thấy appFrame hoặc frameSpinner trong index.html');
+}
 
 el.backBtn.addEventListener('click', closeViewer);
 
