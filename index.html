@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cổng Ứng Dụng Số</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay" hidden>
+        <div class="spinner"></div>
+        <span id="loadingText">Đang tải dữ liệu...</span>
+    </div>
+
+    <!-- Màn hình Dashboard -->
+    <div id="dashboardView" class="dashboard-container">
+        <header class="portal-header">
+            <div class="logo-area">
+                <span class="portal-logo">🧩</span>
+                <div>
+                    <h1>Cổng Ứng Dụng Số</h1>
+                    <span class="badge" id="appCountBadge">0 ứng dụng</span>
+                </div>
+            </div>
+            <div class="header-actions">
+                <label for="txtFileInput" class="btn btn-secondary btn-sm" title="Nạp file apps.txt từ máy nếu chạy offline">
+                    📂 Nạp file .txt
+                </label>
+                <input type="file" id="txtFileInput" accept=".txt" hidden>
+                <button id="reloadTxtBtn" class="btn btn-primary btn-sm">🔄 Tải lại danh sách</button>
+            </div>
+        </header>
+
+        <main class="portal-content">
+            <div class="toolbar-row">
+                <div class="section-title">
+                    <h2>Danh sách ứng dụng</h2>
+                    <p>Chọn một ứng dụng để mở trực tiếp trong trình nhúng</p>
+                </div>
+                <div class="filter-controls">
+                    <input type="text" id="searchInput" class="toolbar-input" placeholder="Tìm kiếm ứng dụng...">
+                    <select id="categoryFilter" class="toolbar-input">
+                        <option value="ALL">Tất cả danh mục</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="statusMessage" class="alert-box" hidden></div>
+
+            <div id="appGrid" class="app-grid"></div>
+        </main>
+    </div>
+
+    <!-- Màn hình Trình Nhúng Iframe -->
+	<div id="viewerView" class="viewer-container" hidden>
+		<!-- Nút nổi luôn hiện khi thanh tiêu đề đã ẩn -->
+		<button id="floatingToolbarBtn" class="floating-toolbar-btn" title="Hiện thanh công cụ">
+			☰
+		</button>
+
+		<header id="viewerHeader" class="viewer-header">
+			<!-- ... giữ nguyên nội dung cũ của bạn ... -->
+			<div class="viewer-actions">
+				<button id="refreshFrameBtn" class="btn btn-secondary btn-sm">🔄 Tải lại</button>
+				<button id="fullscreenBtn" class="btn btn-secondary btn-sm">⛶ Toàn màn hình</button>
+				<a id="openExternalBtn" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm">↗ Tab mới</a>
+				<button id="hideHeaderBtn" class="btn btn-secondary btn-sm" title="Ẩn thanh tiêu đề">▲ Ẩn</button>
+			</div>
+		</header>
+		<!-- ... giữ nguyên phần viewer-frame-wrap ... -->
+	</div>
+    
+
+    <script src="app.js" defer></script>
+</body>
+</html>

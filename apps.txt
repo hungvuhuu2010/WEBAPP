@@ -1,0 +1,24 @@
+# Định dạng: Tên | Mô tả | URL | Icon | Danh mục
+
+# --- Tạo Prompt & AI ---
+Tạo prompt viết KHBG | Hỗ trợ soạn prompt xây dựng kế hoạch bài dạy (KHBD) | https://hungvuhuu2010.github.io/Tao_Prompt_xay_dung_KHBD/ | 📝 | Tạo Prompt & AI
+Tạo prompt phiếu bài tập | Hỗ trợ tạo prompt sinh câu hỏi trắc nghiệm và phiếu bài tập | https://hungvuhuu2010.github.io/pm_promt_tao_tnkq/ | 📋 | Tạo Prompt & AI
+Tạo prompt viết nhạc | Công cụ tạo prompt hỗ trợ sáng tác và viết nhạc | https://hungvuhuu2010.github.io/Music_Prompt_Builder/ | 🎵 | Tạo Prompt & AI
+
+# --- Học Tập & Ôn Luyện ---
+Tự ôn bài | Không gian tự ôn tập kiến thức và luyện tập | https://hungvuhuu2010.github.io/tu_on_bai/ | 📚 | Học Tập & Ôn Luyện
+Tạo trò chơi ô chữ | Thiết kế và tổ chức trò chơi ô chữ tương tác | https://hungvuhuu2010.github.io/tro_choi_o_chu/ | 🧩 | Học Tập & Ôn Luyện
+Hỗ trợ học từ vựng tiếng Anh | Công cụ học và ghi nhớ từ vựng tiếng Anh | https://hungvuhuu2010.github.io/ung_dung_ho_tro_hoc_tu_vung_tieng_anh/ | 🔤 | Học Tập & Ôn Luyện
+Hỗ trợ học cộng trừ lớp 2 | Trực quan hóa phép cộng, trừ có nhớ cho học sinh lớp 2 | https://hungvuhuu2010.github.io/Ho_tro_hoc_cong_tru_co_nho_lop_2/ | ➕ | Học Tập & Ôn Luyện
+Hỗ trợ học cộng trừ số nguyên lớp 6 | Hỗ trợ dạy và học phép cộng, trừ số nguyên lớp 6 | https://hungvuhuu2010.github.io/ho_tro_hoc_cong_tru_so_nguyen/ | 🔢 | Học Tập & Ôn Luyện
+Hỗ trợ dạy học phép toán trên khoảng/đoạn | Minh họa và rèn luyện các phép toán trên tập hợp, khoảng/đoạn | https://hungvuhuu2010.github.io/Ho_tro_day_hoc_phep_toan_tren_khoang_doan | 📏 | Học Tập & Ôn Luyện
+Hỗ trợ học phép toán vectơ | Hỗ trợ dạy và học các phép toán trên vectơ | https://hungvuhuu2010.github.io/ho_tro_day_hoc_vecto/ | ➡️ | Học Tập & Ôn Luyện
+Hỗ trợ học vectơ và tọa độ | Trực quan hóa kiến thức vectơ gắn với hệ tọa độ | https://hungvuhuu2010.github.io/ho_tro_day_hoc_vec_to_va_toa_do/ | 📍 | Học Tập & Ôn Luyện
+Hỗ trợ dạy học tọa độ điểm | Hỗ trợ dạy và học tọa độ điểm trong mặt phẳng | https://hungvuhuu2010.github.io/ho_tro_day_hoc_toa_do_diem_trong_mat_phang/ | 🧭 | Học Tập & Ôn Luyện
+Hỗ trợ dạy học hệ thức lượng trong tam giác | Hỗ trợ khám phá và luyện tập hệ thức lượng trong tam giác thường | https://hungvuhuu2010.github.io/ho_tro_day_hoc_he_thuc_luong_tam_giac_thuong/ | 📐 | Học Tập & Ôn Luyện
+Hỗ trợ dạy học lượng giác | Hỗ trợ giảng dạy và luyện tập kiến thức lượng giác | https://hungvuhuu2010.github.io/ho_tro_day_hoc_luong_giac/ | 🔄 | Học Tập & Ôn Luyện
+Hỗ trợ dạy học đồ thị hàm số lượng giác | Trực quan hóa và vẽ đồ thị hàm số | https://hungvuhuu2010.github.io/Ve_do_thi_ham_so/ | 📈 | Học Tập & Ôn Luyện
+
+# --- Quản Trị & Tiện Ích ---
+Hệ thống quản trị trường học | Công cụ hỗ trợ quản lý và điều hành hoạt động nhà trường | https://hungvuhuu2010.github.io/he_thong_quan_tri_truong_hoc/ | 🏫 | Quản Trị & Tiện Ích
+Hỗ trợ nhập liệu giọng nói | Hỗ trợ nhập văn bản nhanh bằng giọng nói | https://hungvuhuu2010.github.io/ho_tro_nhap_lieu_giong_noi/ | 🎙️ | Quản Trị & Tiện Ích
