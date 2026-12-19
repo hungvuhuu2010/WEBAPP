@@ -16,28 +16,12 @@
 
     <!-- Màn hình Dashboard -->
     <div id="dashboardView" class="dashboard-container">
-        <header class="portal-header">
-            <div class="logo-area">
-                <span class="portal-logo">🧩</span>
-                <div>
-                    <h1>Cổng Ứng Dụng Số</h1>
-                    <span class="badge" id="appCountBadge">0 ứng dụng</span>
-                </div>
-            </div>
-            <div class="header-actions">
-                <label for="txtFileInput" class="btn btn-secondary btn-sm" title="Nạp file apps.txt từ máy nếu chạy offline">
-                    📂 Nạp file .txt
-                </label>
-                <input type="file" id="txtFileInput" accept=".txt" hidden>
-                <button id="reloadTxtBtn" class="btn btn-primary btn-sm">🔄 Tải lại danh sách</button>
-            </div>
-        </header>
-
+        
         <main class="portal-content">
             <div class="toolbar-row">
-                <div class="section-title">
-                    <h2>Danh sách ứng dụng</h2>
-                    <p>Chọn một ứng dụng để mở trực tiếp trong trình nhúng</p>
+                <div>
+                    <h1>🧩Cổng Ứng Dụng Số</h1>
+                    <span class="badge" id="appCountBadge">0 ứng dụng</span>
                 </div>
                 <div class="filter-controls">
                     <input type="text" id="searchInput" class="toolbar-input" placeholder="Tìm kiếm ứng dụng...">
