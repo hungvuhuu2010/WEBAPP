@@ -6,7 +6,6 @@ Tạo prompt phiếu bài tập | Hỗ trợ tạo prompt sinh câu hỏi trắc
 Tạo prompt viết nhạc | Công cụ tạo prompt hỗ trợ sáng tác và viết nhạc | https://hungvuhuu2010.github.io/Music_Prompt_Builder/ | 🎵 | Tạo Prompt & AI
 
 # --- Học Tập & Ôn Luyện ---
-Tự ôn bài | Không gian tự ôn tập kiến thức và luyện tập | https://hungvuhuu2010.github.io/tu_on_bai/ | 📚 | Học Tập & Ôn Luyện
 Tạo trò chơi ô chữ | Thiết kế và tổ chức trò chơi ô chữ tương tác | https://hungvuhuu2010.github.io/tro_choi_o_chu/ | 🧩 | Học Tập & Ôn Luyện
 Hỗ trợ học từ vựng tiếng Anh | Công cụ học và ghi nhớ từ vựng tiếng Anh | https://hungvuhuu2010.github.io/ung_dung_ho_tro_hoc_tu_vung_tieng_anh/ | 🔤 | Học Tập & Ôn Luyện
 Hỗ trợ học xem đồng hồ lớp 2 | Trực quan hóa học xem đồng hồ cho học sinh lớp 2 | https://hungvuhuu2010.github.io/ho_tro_be_hoc_xem_dong_ho/ | 🕒 | Học Tập & Ôn Luyện
