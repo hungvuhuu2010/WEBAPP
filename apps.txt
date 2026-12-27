@@ -4,6 +4,7 @@
 Tạo prompt viết KHBG | Hỗ trợ soạn prompt xây dựng kế hoạch bài dạy (KHBD) | https://hungvuhuu2010.github.io/Tao_Prompt_xay_dung_KHBD/ | 📝 | Tạo Prompt & AI
 Tạo prompt phiếu bài tập | Hỗ trợ tạo prompt sinh câu hỏi trắc nghiệm và phiếu bài tập | https://hungvuhuu2010.github.io/pm_promt_tao_tnkq/ | 📋 | Tạo Prompt & AI
 Tạo prompt viết nhạc | Công cụ tạo prompt hỗ trợ sáng tác và viết nhạc | https://hungvuhuu2010.github.io/Music_Prompt_Builder/ | 🎵 | Tạo Prompt & AI
+Tạo prompt tạo ảnh | Công cụ tạo prompt tạo hình ảnh | https://hungvuhuu2010.github.io/ai-photo-prompt-builder/ | 🖼 | Tạo Prompt & AI
 
 # --- Học Tập & Ôn Luyện ---
 Tạo trò chơi ô chữ | Thiết kế và tổ chức trò chơi ô chữ tương tác | https://hungvuhuu2010.github.io/tro_choi_o_chu/ | 🧩 | Học Tập & Ôn Luyện
